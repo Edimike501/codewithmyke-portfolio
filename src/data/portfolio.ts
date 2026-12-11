@@ -392,16 +392,22 @@ export const portfolioData = {
       title: "Techclime Solutions",
       description:
         "Join a community of innovators. From premium coworking spaces to world-class tech education and expert consulting – all in one place.",
+      architecture:
+        "Architected within a pnpm + Turborepo monorepo powered by a NestJS modular monolith, Prisma ORM, and PostgreSQL. Features a dedicated Auth Frontend SSO issuing single-domain access and refresh tokens across *.techclimesolutions.com subdomains (including a private internal admin portal), paired with Redis caching and BullMQ background workers for transactional emails, booking reminders, and Paystack webhook processing.",
       category: "Web App",
       techStack: [
         "Next.js",
+        "NestJS",
+        "Turborepo",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "OAuth",
+        "Paystack",
         "Tailwind",
         "Figma",
-        "Paystack",
-        "OAuth",
-        "Express.js",
-        "Redis",
-        "PostgreSQL",
       ],
       image: "/projects/techclime-solutions.webp",
       links: {
@@ -412,17 +418,47 @@ export const portfolioData = {
       // render: true
     },
     {
+      id: "climespace",
+      title: "ClimeSpace — Coworking, Offices & Café",
+      description:
+        "Solar-backed coworking desks, lockable private team offices, 4K meeting rooms, a 20+ seat auditorium, and a specialty espresso bar in Lagos. Features instant desk and room reservations, portable QR and 6-digit member check-in passes, and a café menu synced live with bar POS.",
+      architecture:
+        "Built inside the TechClime pnpm + Turborepo monorepo on the shared NestJS modular monolith (Prisma + PostgreSQL) and *.techclimesolutions.com SSO layer with a private internal admin portal. Uses Redis and BullMQ workers for automated QR pass & WhatsApp/email check-in delivery, booking reminders, Paystack webhook settlement, and live bar POS café synchronization.",
+      category: "Web App",
+      techStack: [
+        "Next.js",
+        "NestJS",
+        "Turborepo",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "Paystack",
+        "Tailwind",
+      ],
+      image: "/projects/climespace.webp",
+      links: {
+        demo: "https://climespace.techclimesolutions.com",
+        github: "",
+      },
+      featured: true,
+      // render: true
+    },
+    {
       id: "2",
       title: "Opollo Luxury Properties Ltd",
       description:
         "Premium real estate development, sales & consultancy in Lagos. Expert property investment and transparent legal solutions for local and diaspora buyers.",
+      architecture:
+        "Monolithic full-stack Next.js (App Router) application backed by Prisma ORM and PostgreSQL. Implements Redis for session persistence and API rate limiting, Cloudinary for signed uploads and responsive property media pipelines, Paystack for inspection bookings and payment workflows, and a private internal admin/CMS dashboard for listings, diaspora inquiries, and legal documentation.",
       category: "Web App",
       techStack: [
         "Next.js",
         "Tailwind",
         "Figma",
         "Paystack",
-        "Typescript",
+        "TypeScript",
         "Redis",
         "Prisma",
         "Cloudinary",
@@ -441,16 +477,21 @@ export const portfolioData = {
       title: "Techclime Solutions Bootcamp",
       description:
         "Empowering the next generation of tech talent through intensive, hands-on coding, design, and business training cohorts. Delivered physically and online.",
+      architecture:
+        "Part of the TechClime pnpm + Turborepo monorepo backed by the NestJS modular monolith, Prisma ORM, and PostgreSQL. Integrates seamlessly with the shared-domain *.techclimesolutions.com SSO and private internal admin portal, utilizing Redis and BullMQ background workers for cohort enrollment workflows, scheduled reminders, transactional emails, and Paystack payment webhooks.",
       category: "Web App",
       techStack: [
         "Next.js",
+        "NestJS",
+        "Turborepo",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "Paystack",
         "Tailwind",
         "Figma",
-        "Paystack",
-        "Typescript",
-        "Redis",
-        "MongoDB",
-        "PostgreSQL",
       ],
       image: "/projects/techclime-bootcamp.webp",
       links: {
@@ -465,17 +506,19 @@ export const portfolioData = {
       title: "ViceLamoda Collectives",
       description:
         "Discover exclusive luxury fashion collections. Vicelamoda Collectives brings you the finest in modern style and elegance.",
+      architecture:
+        "Decoupled Next.js luxury storefront and Express.js REST API backed by MongoDB (Mongoose). Uses Redis for product catalog caching, cart/session state, and rate limiting; Firebase for auth and media infrastructure; Paystack for checkout settlement; and a webhook-driven order and inventory fulfillment pipeline paired with an internal admin dashboard supporting manual override actions.",
       category: "Web App",
       techStack: [
         "Next.js",
         "Tailwind",
         "Figma",
         "Paystack",
-        "Stripe",
         "Firebase",
         "Express.js",
         "Redis",
         "MongoDB",
+        "Mongoose",
       ],
       image: "/projects/vicelamoda.webp",
       links: {
@@ -486,38 +529,18 @@ export const portfolioData = {
       // render: true
     },
     {
-      id: "5",
-      title: "Pricis",
-      description:
-        "Pricis generates professional pricing and scope documents in seconds — so you stop undercharging and start getting paid what your work is worth.",
-      category: "Web App",
-      techStack: [
-        "Next.js",
-        "Tailwind",
-        "Figma",
-        "Firebase",
-        "Express.js",
-        "MongoDB",
-      ],
-      image: "/projects/pricis.webp",
-      links: {
-        demo: "https://pricis-web.vercel.app",
-        github: "",
-      },
-      featured: true,
-      // render: true
-    },
-
-    {
       id: "6",
       title: "Yunospace",
       description:
         "An Ed-Tech platform for remote learning and collaboration with schools.",
+      architecture:
+        "Multi-tenant Ed-Tech platform built with a Next.js frontend and Express.js API using Prisma ORM over MySQL, enforcing strict school-level RBAC (admins, teachers, students). Features WebSockets for real-time chat, presence, and instant notifications, Redis for session and cache storage, plus dedicated file/assignment submission pipelines and background job processing.",
       category: "Web App",
       techStack: [
         "Next.js",
         "WebSockets",
         "Express.js",
+        "Prisma",
         "Redis",
         "MySQL",
         "Tailwind",
