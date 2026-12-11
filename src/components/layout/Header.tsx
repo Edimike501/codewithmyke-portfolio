@@ -3,7 +3,8 @@
 import { Button } from "@/components/ui/button";
 import { portfolioData } from "@/data/portfolio";
 import { AnimatePresence, motion, Variants } from "framer-motion";
-import { Menu, Terminal, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Link as ScrollLink } from "react-scroll";
 
@@ -41,12 +42,20 @@ export function Header() {
       <div className="container px-4 md:px-6 mx-auto flex items-center justify-between">
         {/* Logo */}
         <ScrollLink
+          href="#hero"
           to="hero"
           smooth={true}
           duration={500}
-          className="cursor-pointer flex items-center gap-2 group">
-          <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center border border-primary/20 group-hover:border-primary/50 transition-colors">
-            <Terminal className="w-5 h-5 text-primary" />
+          className="cursor-pointer flex items-center gap-3 group">
+          <div className="relative w-10 h-10 rounded-full overflow-hidden bg-white ring-2 ring-primary/40 group-hover:ring-primary transition-all shadow-[0_0_12px_rgba(0,240,255,0.2)] shrink-0">
+            <Image
+              src="/images/avatar-white.webp"
+              alt={portfolioData.identity.name}
+              fill
+              sizes="40px"
+              priority
+              className="object-cover object-top"
+            />
           </div>
           <span className="font-mono font-bold text-xl tracking-tighter">
             {portfolioData.identity.name}
@@ -55,10 +64,13 @@ export function Header() {
         </ScrollLink>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav
+          aria-label="Primary navigation"
+          className="hidden md:flex items-center gap-8">
           {portfolioData.navItems.map((item, index) => (
             <ScrollLink
               key={index}
+              href={`#${item.link}`}
               to={item.link}
               spy={true}
               smooth={true}
@@ -81,6 +93,9 @@ export function Header() {
 
         {/* Mobile Toggle */}
         <button
+          type="button"
+          aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={mobileMenuOpen}
           className="md:hidden p-2 text-foreground"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
           {mobileMenuOpen ? <X /> : <Menu />}
@@ -99,6 +114,7 @@ export function Header() {
               {portfolioData.navItems.map((item, index) => (
                 <ScrollLink
                   key={index}
+                  href={`#${item.link}`}
                   to={item.link}
                   smooth={true}
                   offset={-100}

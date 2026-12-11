@@ -1,15 +1,24 @@
 import { portfolioData } from "@/data/portfolio";
-import { Github, Linkedin, Terminal, Twitter, X } from "lucide-react";
+import { Github, Linkedin, Terminal, Twitter } from "lucide-react";
 import { IconType } from "react-icons";
-import { FaWhatsapp } from "react-icons/fa6";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaTiktok,
+  FaWhatsapp,
+  FaXTwitter
+} from "react-icons/fa6";
 
 export function Footer() {
   const iconMap: Record<string, IconType> = {
     Github: Github,
     Linkedin: Linkedin,
     Twitter: Twitter,
-    X: X,
-    Whatsapp: FaWhatsapp
+    X: FaXTwitter,
+    Whatsapp: FaWhatsapp,
+    Facebook: FaFacebookF,
+    Instagram: FaInstagram,
+    TikTok: FaTiktok
   };
 
   return (
@@ -33,7 +42,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="flex gap-4">
+          <div className="flex flex-wrap justify-center gap-3">
             {portfolioData.identity.socials.map((social) => {
               const Icon = iconMap[social.icon] || Terminal;
               return (
@@ -42,6 +51,7 @@ export function Footer() {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={`Connect with ${portfolioData.identity.name} on ${social.platform}`}
                   className="p-2 rounded-full bg-primary/5 text-primary hover:bg-primary/20 transition-colors border border-primary/10">
                   <Icon className="w-5 h-5" />
                 </a>

@@ -4,9 +4,11 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { portfolioData } from "@/data/portfolio";
+import { siteConfig } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Mail, Send, Terminal } from "lucide-react";
 import { useState } from "react";
+import { FaWhatsapp } from "react-icons/fa6";
 
 import { cn } from "@/lib/utils";
 
@@ -97,6 +99,24 @@ export function Contact() {
                 </div>
               </a>
 
+              <a
+                href={siteConfig.socials.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 group">
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary/20 transition-colors">
+                  <FaWhatsapp className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="text-sm text-muted-foreground">
+                    WhatsApp Direct
+                  </div>
+                  <div className="text-lg font-mono font-bold group-hover:text-primary transition-colors">
+                    Chat on WhatsApp
+                  </div>
+                </div>
+              </a>
+
               <div className="p-6 rounded-2xl bg-muted/5 border border-border/50 backdrop-blur-sm">
                 <div className="flex items-center gap-2 mb-4 text-primary">
                   <Terminal className="w-5 h-5" />
@@ -105,7 +125,9 @@ export function Contact() {
                 <div className="font-mono text-sm space-y-2 text-muted-foreground">
                   <p>
                     <span className="text-green-500">➜</span> Current Location:{" "}
-                    <span className="text-foreground">Remote / Global</span>
+                    <span className="text-foreground">
+                      Lagos, Nigeria • Remote Worldwide
+                    </span>
                   </p>
                   <p>
                     <span className="text-green-500">➜</span> Availability:{" "}

@@ -1,3 +1,5 @@
+import { siteConfig } from "@/lib/seo";
+
 /* --- Types --- */
 
 export interface NavItem {
@@ -85,29 +87,46 @@ export interface Partnership {
 export const portfolioData = {
   // 1. Personal Identity
   identity: {
-    name: "Osinachi Michael ", // Replace with your name
-    title: "Senior Full-Stack & Software Architect",
+    name: "Osinachi Michael",
+    title: "Senior Full-Stack & Backend Engineer",
     tagline: "Engineering the future of digital interaction.",
     email: "devmyke24@gmail.com",
-    avatar: "/assets/avatar.jpg", // Add your photo here
+    avatar: "/images/profile-white.webp",
     socials: [
       {
         platform: "GitHub",
-        url: "https://github.com/Edimike501",
+        url: siteConfig.socials.github,
         icon: "Github",
       },
       {
         platform: "LinkedIn",
-        url: "https://www.linkedin.com/in/osinachi-michael/",
-        // url: "https://www.linkedin.com/in/edimike-edimike-201ba225a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+        url: siteConfig.socials.linkedin,
         icon: "Linkedin",
       },
-      // { platform: "Twitter", url: "https://x.com/D3v_Myk3", icon: "Twitter" },
-      { platform: "X", url: "https://x.com/D3v_Myk3", icon: "X" },
       {
-        platform: "Whatsapp",
-        url: "https://wa.me/2349128093115",
+        platform: "X",
+        url: siteConfig.socials.x,
+        icon: "X",
+      },
+      {
+        platform: "WhatsApp",
+        url: siteConfig.socials.whatsapp,
         icon: "Whatsapp",
+      },
+      {
+        platform: "Facebook",
+        url: siteConfig.socials.facebook,
+        icon: "Facebook",
+      },
+      {
+        platform: "Instagram",
+        url: siteConfig.socials.instagram,
+        icon: "Instagram",
+      },
+      {
+        platform: "TikTok",
+        url: siteConfig.socials.tiktok,
+        icon: "TikTok",
       },
     ] as SocialLink[],
   },
@@ -321,7 +340,7 @@ export const portfolioData = {
       category: "Web App",
       techStack: [
         "NestJS",
-        "Next.js 15",
+        "Next.js 16",
         "Turborepo",
         "TypeScript",
         "Prisma",
@@ -332,12 +351,12 @@ export const portfolioData = {
         "Tailwind CSS",
         "Paystack",
       ],
-      image: "/techclime.png",
+      image: "/projects/afritrade-marketplace.webp",
       links: {
         demo: "https://afritrade.techclimesolutions.com/",
         github: "https://github.com/Edimike501/afritrade-public",
       },
-      featured: false,
+      featured: true,
       // render: true
     },
     {
@@ -360,12 +379,12 @@ export const portfolioData = {
         "shadcn/ui",
         "Cloudflare R2",
       ],
-      image: "/techclime.png",
+      image: "/projects/afritrade-admin.webp",
       links: {
         demo: "https://afritrade-admin.techclimesolutions.com/",
         github: "https://github.com/Edimike501/afritrade-public",
       },
-      featured: false,
+      featured: true,
       // render: true
     },
     {
@@ -384,7 +403,7 @@ export const portfolioData = {
         "Redis",
         "PostgreSQL",
       ],
-      image: "/techclime.png",
+      image: "/projects/techclime-solutions.webp",
       links: {
         demo: "https://techclimesolutions.com",
         github: "",
@@ -409,7 +428,7 @@ export const portfolioData = {
         "Cloudinary",
         "PostgreSQL",
       ],
-      image: "/opollo-luxury.png",
+      image: "/projects/opollo-luxury.webp",
       links: {
         demo: "https://opolloluxuries.com",
         github: "",
@@ -433,7 +452,7 @@ export const portfolioData = {
         "MongoDB",
         "PostgreSQL",
       ],
-      image: "/techclime.png",
+      image: "/projects/techclime-bootcamp.webp",
       links: {
         demo: "https://skillup.techclimesolutions.com",
         github: "",
@@ -458,7 +477,7 @@ export const portfolioData = {
         "Redis",
         "MongoDB",
       ],
-      image: "/vicelamoda.png",
+      image: "/projects/vicelamoda.webp",
       links: {
         demo: "https://vicelamoda.fashion",
         github: "https://github.com/D3v-Myk3/vicelamoda-store/",
@@ -480,7 +499,7 @@ export const portfolioData = {
         "Express.js",
         "MongoDB",
       ],
-      image: "/vicelamoda.png",
+      image: "/projects/pricis.webp",
       links: {
         demo: "https://pricis-web.vercel.app",
         github: "",
@@ -504,8 +523,8 @@ export const portfolioData = {
         "Tailwind",
         "Figma",
       ],
-      image: "/projects/nebula.jpg",
-      links: { demo: "https://yunospace.com", github: "https://github.com" },
+      image: "/projects/yunospace.webp",
+      links: { demo: "https://yunospace.com", github: "" },
       featured: true,
       // render: true
     },
@@ -526,9 +545,9 @@ export const portfolioData = {
       url: "https://techclimesolutions.com",
     },
     {
-      companyName: "Alpha Ventures",
-      role: "Co-Founder",
-      logo: "/partners/alpha.svg",
+      companyName: "Afritrade Connect",
+      role: "Co-Founder & Software Eng",
+      logo: "/partners/alpha. svg",
       url: "#",
     },
   ] as Partnership[],
