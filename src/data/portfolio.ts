@@ -182,7 +182,7 @@ export const portfolioData = {
     stats: [
       {
         label: "YEARS EXPERIENCE",
-        value: "5+",
+        value: "4+",
         description: "Building and delivering production-ready systems",
         icon: "Calendar",
       },
