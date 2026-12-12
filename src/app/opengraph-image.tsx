@@ -126,27 +126,52 @@ export default async function OpenGraphImage() {
           </div>
         </div>
 
-        {/* Right: Framed Portrait */}
+        {/* Right: Framed Portrait & CTA */}
         <div
           style={{
             display: "flex",
+            flexDirection: "column",
             alignItems: "center",
             justifyContent: "center",
-            padding: "6px",
-            borderRadius: "9999px",
-            background: "linear-gradient(135deg, #00f0ff, #9933ff)",
-            boxShadow: "0 0 60px rgba(0, 240, 255, 0.25)"
+            gap: "24px"
           }}>
-          <img
-            src={portraitSrc}
-            alt={siteConfig.name}
-            width={340}
-            height={340}
+          <div
             style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "6px",
               borderRadius: "9999px",
-              objectFit: "cover"
-            }}
-          />
+              background: "linear-gradient(135deg, #00f0ff, #9933ff)",
+              boxShadow: "0 0 60px rgba(0, 240, 255, 0.25)"
+            }}>
+            <img
+              src={portraitSrc}
+              alt={siteConfig.name}
+              width={310}
+              height={310}
+              style={{
+                borderRadius: "9999px",
+                objectFit: "cover"
+              }}
+            />
+          </div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "12px 28px",
+              borderRadius: "9999px",
+              background: "linear-gradient(90deg, #00f0ff, #7c3aed)",
+              color: "#030014",
+              fontSize: "20px",
+              fontWeight: 700,
+              letterSpacing: "0.01em",
+              boxShadow: "0 8px 30px rgba(0, 240, 255, 0.28)"
+            }}>
+            Explore Portfolio →
+          </div>
         </div>
       </div>
     ),

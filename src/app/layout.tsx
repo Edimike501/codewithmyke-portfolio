@@ -49,13 +49,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     title: siteConfig.title,
-    description: siteConfig.description,
+    description: siteConfig.ogDescription,
     siteName: `${siteConfig.name} (${siteConfig.alias})`
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
-    description: siteConfig.description,
+    description: siteConfig.ogDescription,
     creator: siteConfig.twitterHandle,
     site: siteConfig.twitterHandle
   },
