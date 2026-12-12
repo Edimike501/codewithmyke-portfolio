@@ -8,7 +8,9 @@ export const siteConfig = {
   role: "Full-Stack & Backend Engineer",
   title: "Osinachi Michael | Full-Stack & Backend Engineer",
   description:
-    "Osinachi Michael (DevMyke) — Full-Stack & Backend Engineer based in Lagos, Nigeria, working remotely worldwide. Architecting scalable NestJS, Next.js, TypeScript, and Python systems.",
+    "Osinachi Michael (DevMyke) — Full-Stack & Backend Engineer in Lagos, Nigeria (Remote). Building scalable NestJS, Next.js, TypeScript & Python systems.",
+  ogDescription:
+    "Osinachi Michael (DevMyke) — Full-Stack & Backend Engineer. Scalable NestJS, Next.js, TypeScript & Python systems.",
   location: {
     city: "Lagos",
     country: "Nigeria",
