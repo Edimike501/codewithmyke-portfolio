@@ -20,7 +20,7 @@ export function Hero() {
       <div className="container px-4 md:px-6 z-10 grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
         {/* Left: Text Content */}
         <motion.div
-          initial={{ opacity: 0, x: -20 }}
+          initial={false}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
           className="lg:col-span-7">
@@ -84,7 +84,7 @@ export function Hero() {
 
         {/* Right: Framed Studio Portrait + Compact Code Snippet */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.94 }}
+          initial={false}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.15 }}
           className="lg:col-span-5 relative flex flex-col items-center lg:items-end justify-center">
@@ -125,7 +125,7 @@ export function Hero() {
 
             {/* Anchored Compact IDE Code Snippet */}
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35 }}
               className="relative -mt-10 sm:-ml-8 z-20 w-full sm:w-[94%] bg-card/90 backdrop-blur-xl border border-border rounded-xl shadow-2xl overflow-hidden hover:border-primary/50 transition-colors duration-500">

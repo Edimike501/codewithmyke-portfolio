@@ -15,8 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return pages
     .filter((page) => !page.startsWith("#"))
     .map((page) => ({
-      url: `${siteConfig.url}${page ? `/${page}` : "/"}`,
-      lastModified: new Date(),
+      url: `${siteConfig.url}${page ? `/${page}` : ""}`,
       changeFrequency: "weekly",
       priority: 1
     }));

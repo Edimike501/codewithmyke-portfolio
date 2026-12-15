@@ -99,3 +99,17 @@
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
   }
 }
+
+.animations-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 500ms ease,
+    transform 500ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animations-ready [data-reveal] {
+    transition: none;
+  }
+}

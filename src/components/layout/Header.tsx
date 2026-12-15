@@ -21,7 +21,6 @@ export function Header() {
   }, []);
 
   const navVariants: Variants = {
-    hidden: { y: -100, opacity: 0 },
     visible: {
       y: 0,
       opacity: 1,
@@ -32,7 +31,7 @@ export function Header() {
   return (
     <motion.header
       variants={navVariants}
-      initial="hidden"
+      initial={false}
       animate="visible"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled

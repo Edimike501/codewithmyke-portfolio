@@ -76,7 +76,8 @@ export function Architecture() {
 
         {/* Philosophy Intro Banner */}
         <motion.div
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
+          data-reveal
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
@@ -114,7 +115,8 @@ export function Architecture() {
             return (
               <motion.div
                 key={pillar.title}
-                initial={{ opacity: 0, y: 20 }}
+                initial={false}
+                data-reveal
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}
@@ -159,7 +161,8 @@ export function Architecture() {
 
         {/* Live Architecture Flow Visualization */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.98 }}
+          initial={false}
+          data-reveal
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}

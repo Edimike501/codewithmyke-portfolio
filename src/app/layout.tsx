@@ -1,5 +1,6 @@
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { AnimationEnhancer } from "@/components/animation/AnimationEnhancer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/lib/seo";
 import { Analytics } from "@vercel/analytics/next";
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
   publisher: siteConfig.name,
   category: "technology",
   alternates: {
-    canonical: "/"
+    canonical: siteConfig.url
   },
   openGraph: {
     type: "profile",
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
     lastName: "Michael",
     username: siteConfig.alias,
     locale: "en_US",
-    url: "/",
+    url: siteConfig.url,
     title: siteConfig.title,
     description: siteConfig.ogDescription,
     siteName: `${siteConfig.name} (${siteConfig.alias})`
@@ -94,6 +95,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen bg-background text-foreground antialiased selection:bg-primary selection:text-black font-sans`}>
         <JsonLd />
+        <AnimationEnhancer />
         <div className="fixed inset-0 z-[-1] bg-[url('/grid.svg')] bg-center [mask-image:linear-gradient(180deg,white,rgba(255,255,255,0))]" />
 
         <Header />

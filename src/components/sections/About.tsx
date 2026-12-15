@@ -82,7 +82,8 @@ export function About() {
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left: Bio Content */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={false}
+            data-reveal
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}>
@@ -125,7 +126,8 @@ export function About() {
                 return (
                   <motion.div
                     key={index}
-                    initial={{ opacity: 0, y: 10 }}
+                    initial={false}
+                    data-reveal
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: index * 0.1 }}
@@ -153,7 +155,8 @@ export function About() {
               return (
                 <motion.div
                   key={index}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
+                  data-reveal
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}>

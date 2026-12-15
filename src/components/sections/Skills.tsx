@@ -88,7 +88,8 @@ export function Skills() {
                   return (
                     <motion.div
                       key={skillIndex}
-                      initial={{ opacity: 0, scale: 0.8 }}
+                      initial={false}
+                      data-reveal
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true }}
                       transition={{ duration: 0.3, delay: skillIndex * 0.05 }}>
